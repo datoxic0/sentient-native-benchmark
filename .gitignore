@@ -1,0 +1,15 @@
+node_modules/
+dist/
+archive/
+
+# Rust Build Artifacts
+sentient_bench/target/
+
+# Benchmark Temp Data
+*.dat
+bench_iops_swarm/
+
+# Generated Reports
+report.txt
+report.csv
+report.json
